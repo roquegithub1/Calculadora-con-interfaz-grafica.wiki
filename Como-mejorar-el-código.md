@@ -6,8 +6,8 @@ entonces:
 ---
 $ python -m SimpleHttpServer 8000
 ---
----html
-<head>
+---
+<html>
 
-</head>
+</html>
 ---
